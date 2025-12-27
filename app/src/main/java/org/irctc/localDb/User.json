@@ -1,0 +1,41 @@
+[
+  {
+    "userId" : 1,
+    "userName" : "Akshith",
+    "password" : "1234",
+    "hashPassword" : "abc#1234",
+    "bookedTickets" : {
+       "ticketId" : 11,
+       "userId" : 1,
+       "source" : "Mancherial",
+       "destination": "Warangal",
+       "confirmDate": "2025-12-27T14:30:00Z",
+       "journeyDate": "2025-12-28T1:30:00Z",
+       "train" : {
+           "trainId": 111,
+           "number":  12457,
+           "availableSeats": [
+             [0, 0, 0, 0, 0],
+             [0, 0, 0, 0, 0],
+             [0, 0, 0, 0, 0],
+             [0, 0, 0, 0, 0]
+           ],
+           "departTime": "2025-12-28T1:30:00Z",
+           "stationTime": {
+             "Mancherial": "1:30:30",
+             "Ramagundam": "2:30:30",
+             "Peddapalli": "3:30:30",
+             "Kazipet Junction": "4:30:30",
+             "Warangal": "5:30:30"
+           },
+           "stations" : ["Mancherial",
+             "Ramagundam",
+             "Peddapalli",
+             "Kazipet Junction",
+             "Warangal"
+           ]
+       }
+    }
+  },
+  {}
+]
